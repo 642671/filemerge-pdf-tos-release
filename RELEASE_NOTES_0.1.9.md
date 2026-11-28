@@ -9,7 +9,7 @@ the same as 0.1.8; the x86_64 App Center listing remains on 0.1.8.
 
 | File | Architecture | Size | SHA-256 |
 | --- | --- | ---: | --- |
-| `filemerge-pdf_0.1.9_aarch64.deb` | arm64 | 6,883,608 bytes | `f5757f20c3fdfb3d7e61abcdcc4b609278ec28042b3a427f777349f0d9245213` |
+| `filemerge-pdf_0.1.9_aarch64.deb` | arm64 | 6,883,612 bytes | `9602464306a45a02564964ea6115e82fe6d8fd91b610df75e5a5ac3094ca0d3a` |
 
 Build: `python3 build.py --platform aarch64` (TOS 7 single-package Deb layout;
 bundled pypdf 7.1.0, Pillow 12.2.0 and typing_extensions 4.16.0 for

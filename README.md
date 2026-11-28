@@ -10,7 +10,7 @@ The full development source repository is private. Only installable release asse
 
 | Asset | SHA-256 |
 | --- | --- |
-| `filemerge-pdf_0.1.9_aarch64.deb` | `f5757f20c3fdfb3d7e61abcdcc4b609278ec28042b3a427f777349f0d9245213` |
+| `filemerge-pdf_0.1.9_aarch64.deb` | `9602464306a45a02564964ea6115e82fe6d8fd91b610df75e5a5ac3094ca0d3a` |
 
 The x86_64 App Center listing remains on **v0.1.8**:
 
