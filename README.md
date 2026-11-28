@@ -6,18 +6,23 @@ The full development source repository is private. Only installable release asse
 
 ## Latest release
 
-**v0.1.8** — 2026-11-18
+**v0.1.9** — 2026-11-28 (aarch64 / arm64; same features as 0.1.8)
+
+| Asset | SHA-256 |
+| --- | --- |
+| `filemerge-pdf_0.1.9_aarch64.deb` | `f5757f20c3fdfb3d7e61abcdcc4b609278ec28042b3a427f777349f0d9245213` |
+
+The x86_64 App Center listing remains on **v0.1.8**:
 
 | Asset | SHA-256 |
 | --- | --- |
 | `filemerge-pdf_0.1.8_x86_64.deb` | `193a1af6ab4a88c04d7999b3cdc068bd9f9940c7b267c32804164d3859b85176` |
-| `filemerge-pdf_0.1.8_aarch64.deb` | `ef62920d4da8c89101b060337b421276f31cd0535f695198b930dcda7e700fa4` |
 
 Download the matching `.sha256` file from the same Release. Previous releases remain available under [Releases](https://github.com/642671/filemerge-pdf-tos-release/releases).
 
 ## Requirements
 
-- TerraMaster TOS 7.0+ (TOS 7.1 tested on x86_64)
+- TerraMaster TOS 7.0+ (TOS 7.1 tested on x86_64; TOS 7 aarch64 tested via dpkg on an ARM NAS)
 - Architecture: `x86_64` / Debian `amd64` or `aarch64` / Debian `arm64`
 - Python 3.10 runtime is provided by TOS; the application bundles pypdf, Pillow and typing_extensions
 - LibreOffice is optional: Word/Excel export requires a system-installed LibreOffice. Without it, such exports are blocked with a clear error instead of producing incomplete PDFs
@@ -33,7 +38,7 @@ sudo apt-get install -y --no-install-recommends libreoffice-writer libreoffice-c
 Download the package for your NAS architecture, then install from App Center's manual installation or:
 
 ```sh
-sudo dpkg -i filemerge-pdf_0.1.8_x86_64.deb
+sudo dpkg -i filemerge-pdf_0.1.9_aarch64.deb
 ```
 
 The package starts `filemergepdf-system.service` and creates `/var/api/filemerge-pdf.sock`. Installation diagnostics are written to `/usr/local/filemerge-pdf/logs/postinst-diagnostic.txt` when startup fails.
@@ -57,7 +62,7 @@ The package starts `filemergepdf-system.service` and creates `/var/api/filemerge
 - The 0.1.x line is an administrator single-user MVP; per-TOS-user workspace isolation is not implemented.
 - Encrypted PDF input is rejected in this version.
 - Page-level PDF editing is planned for P1; current sorting is file-level.
-- App Center disable/uninstall data-retention paths and aarch64 runtime testing are not yet verified.
+- App Center disable/uninstall data-retention paths are not yet verified; aarch64 runtime was verified via dpkg on an ARM NAS.
 - Windows PySide6 desktop version is not part of this release.
 
 ## License
